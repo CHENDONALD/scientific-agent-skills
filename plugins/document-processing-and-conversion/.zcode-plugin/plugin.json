@@ -1,7 +1,7 @@
 {
   "name": "document-processing-and-conversion",
-  "description": "Document Processing & Conversion (\u5b98\u65b9: Scientific Packages > Document Processing & Conversion)",
-  "version": "1.2.1",
+  "description": "Document Processing & Conversion (官方: Scientific Packages > Document Processing & Conversion)",
+  "version": "1.2.2",
   "skills": [
     "./skills/docx",
     "./skills/markitdown",

@@ -1,7 +1,7 @@
 {
   "name": "scientific-communication-and-publishing",
-  "description": "Scientific Communication & Publishing (\u5b98\u65b9: Scientific Packages > Scientific Communication & Publishing)",
-  "version": "1.2.1",
+  "description": "Scientific Communication & Publishing (官方: Scientific Packages > Scientific Communication & Publishing)",
+  "version": "1.2.2",
   "skills": [
     "./skills/bgpt-paper-search",
     "./skills/pyzotero",

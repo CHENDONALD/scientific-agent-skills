@@ -1,7 +1,7 @@
 {
   "name": "scientific-databases-and-data-access",
-  "description": "Scientific Databases & Data Access (\u5b98\u65b9: Scientific Databases & Data Access > Scientific Databases & Data Access)",
-  "version": "1.2.1",
+  "description": "Scientific Databases & Data Access (官方: Scientific Databases & Data Access > Scientific Databases & Data Access)",
+  "version": "1.2.2",
   "skills": [
     "./skills/database-lookup",
     "./skills/depmap",

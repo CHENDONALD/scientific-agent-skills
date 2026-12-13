@@ -1,7 +1,7 @@
 {
   "name": "machine-learning-and-deep-learning",
-  "description": "Machine Learning & Deep Learning (\u5b98\u65b9: Scientific Packages > Machine Learning & Deep Learning)",
-  "version": "1.2.1",
+  "description": "Machine Learning & Deep Learning (官方: Scientific Packages > Machine Learning & Deep Learning)",
+  "version": "1.2.2",
   "skills": [
     "./skills/aeon",
     "./skills/cirq",
